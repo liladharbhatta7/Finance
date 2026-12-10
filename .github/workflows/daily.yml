@@ -1,8 +1,8 @@
 name: Daily Nepali Shorts Generator
 
 on:
-  schedule:
-    - cron: '15 23 * * *'
+#turned off
+
   workflow_dispatch:
 
 # Prevents two runs from updating state.json at the same time
